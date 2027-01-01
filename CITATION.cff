@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this formalization, please cite the published Archive of Formal Proofs entry."
+title: "First-Order Methods for Smooth Convex Optimization in Isabelle/HOL"
+authors:
+  - given-names: Feier
+    family-names: Lyu
+    orcid: https://orcid.org/0009-0000-5670-8831
+repository-code: https://github.com/lyuf09/projected-gradient-descent
+url: https://isa-afp.org/entries/Projected_Gradient_Descent.html
+license: BSD-2-Clause
+preferred-citation:
+  type: article
+  title: "First-Order Methods for Smooth Convex Optimization in Isabelle/HOL"
+  authors:
+    - given-names: Feier
+      family-names: Lyu
+      orcid: https://orcid.org/0009-0000-5670-8831
+  journal: Archive of Formal Proofs
+  year: 2026
+  month: 7
+  issn: 2150-914x
+  url: https://isa-afp.org/entries/Projected_Gradient_Descent.html
