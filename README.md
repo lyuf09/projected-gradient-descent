@@ -1,14 +1,12 @@
-# Projected Gradient Descent in Isabelle/HOL
+# First-Order Methods for Smooth Convex Optimization in Isabelle/HOL
 
-This repository contains an Isabelle/HOL formalization of reusable infrastructure for first-order methods in smooth convex optimization, with projected-gradient descent as the central application.
+Feier Lyu is the sole author of this entry, published in the *Archive of Formal Proofs* on July 2, 2026.
 
-The development is designed as a library for formal reasoning about gradient-based optimization methods.  It provides abstract interfaces for gradients, convexity, smooth upper bounds, descent estimates, projection geometry, projected-gradient mappings, residual certificates, strong convexity, linear convergence rates, Lipschitz-smoothness bridges, and concrete quadratic examples.
+[Official AFP publication](https://isa-afp.org/entries/Projected_Gradient_Descent.html) · [DBLP record](https://dblp.org/rec/journals/afp/Lyu26a)
 
-The project is structured as an AFP-oriented entry under the theme:
+This reusable Isabelle/HOL library formally verifies results for first-order methods in smooth convex optimization, with projected-gradient descent as its central application. It provides interfaces for gradients, first-order convexity, smooth quadratic upper bounds, and descent and telescoping arguments, together with projection geometry and projected-gradient mappings for constrained problems.
 
-**Projected-gradient descent and reusable descent/projection convergence infrastructure for smooth convex optimization in Isabelle/HOL.**
-
-**Submission status:** Submitted to the Archive of Formal Proofs on July 2, 2026; currently under review.
+The library establishes sublinear convergence bounds for gradient descent and projected-gradient descent, and supplies finite-horizon residual and stationarity certificates for the projected method. Under strong convexity and the stated smoothness and step-size assumptions, it also establishes linear convergence bounds for projected-gradient descent. `Main_Results` exposes stable theorem groups and aliases for downstream formal developments.
 
 ## Overview
 
@@ -59,7 +57,7 @@ begin
 end
 ```
 
-After installation as an AFP entry, client theories should import the entry through the AFP session-qualified theory name.
+When using the published AFP session, downstream theories should import `Projected_Gradient_Descent.Main_Results`.
 
 For local development inside this repository, the theories can be built directly using the Isabelle session defined in `ROOT`.
 
@@ -235,9 +233,9 @@ Smoothness, convexity, projection geometry, descent estimates, residual estimate
 
 The internal proof files are organized into layers, while `Main_Results` exposes a stable public theorem surface.  Downstream developments should normally import `Main_Results` rather than depending on the internal organization of the proof files.
 
-### AFP-oriented structure
+### AFP session structure
 
-The repository is structured as an Isabelle session with a `ROOT` file, an AFP-style document, public theorem interface, examples, and an umbrella theory. The entry was submitted to the Archive of Formal Proofs on July 2, 2026; the structure is being kept stable during AFP review and for future maintenance.
+The Isabelle session includes a `ROOT` file, an AFP-style document, a public theorem interface, examples, and an umbrella theory.
 
 ### Stability for future extensions
 
@@ -278,13 +276,11 @@ The current development contains:
 * a public theorem interface in `Main_Results`;
 * a downstream-usage demonstration in `Examples_Using_Main_Results`;
 * an umbrella theory for the whole entry;
-* an AFP-oriented document and bibliography.
+* an AFP-style document and bibliography.
 
-The development was submitted to the Archive of Formal Proofs on July 2, 2026 and is currently under review. During review and future maintenance, the theorem surface should remain stable; further work should focus on requested revisions, documentation polish, theorem naming stability, and build hygiene rather than adding unrelated algorithms.
+Maintenance focuses on documentation, stable theorem names, and reproducible builds.
 
-## Build and maintenance checks during AFP review
-
-During AFP review and for future maintenance, use the following checks.
+## Build and maintenance checks
 
 1. Run a full Isabelle build:
 
@@ -340,7 +336,7 @@ Possible future extensions include:
 * additional convergence criteria based on projected-gradient mappings;
 * more downstream client examples using the public theorem surface.
 
-These extensions are not required for the current AFP-oriented core, but they would naturally build on the existing interfaces.
+These extensions could build on the published entry's existing interfaces.
 
 ## References
 
@@ -352,6 +348,27 @@ The mathematical development follows standard material from convex optimization 
 * Dimitri P. Bertsekas, `Nonlinear Programming`.
 
 The AFP document also discusses related formalization work, including the AFP entry `Unconstrained Optimization` and recent Lean4 work on formalizing convergence rates of first-order algorithms for convex optimization.
+
+## Citation
+
+Please cite the published AFP entry when referencing this formalization. Machine-readable citation metadata is available in [CITATION.cff](CITATION.cff).
+
+```bibtex
+@article{Projected_Gradient_Descent-AFP,
+  author  = {Feier Lyu},
+  title   = {First-Order Methods for Smooth Convex Optimization in Isabelle/HOL},
+  journal = {Archive of Formal Proofs},
+  month   = {July},
+  year    = {2026},
+  note    = {\url{https://isa-afp.org/entries/Projected_Gradient_Descent.html},
+             Formal proof development},
+  ISSN    = {2150-914x},
+}
+```
+
+## Attribution and AI Dataset Use
+
+Please credit the formalization in downstream research and retain its provenance where practicable when including it in datasets or benchmarks. See [ATTRIBUTION.md](ATTRIBUTION.md) for the full scholarly attribution request.
 
 ## License
 
