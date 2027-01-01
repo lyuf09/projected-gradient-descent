@@ -1,0 +1,3 @@
+session PGD_Downstream_Client = Projected_Gradient_Descent +
+  theories
+    Boundary_Constrained_Quadratic

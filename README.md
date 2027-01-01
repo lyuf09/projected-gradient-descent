@@ -8,6 +8,13 @@ This reusable Isabelle/HOL library formally verifies results for first-order met
 
 The library establishes sublinear convergence bounds for gradient descent and projected-gradient descent, and supplies finite-horizon residual and stationarity certificates for the projected method. Under strong convexity and the stated smoothness and step-size assumptions, it also establishes linear convergence bounds for projected-gradient descent. `Main_Results` exposes stable theorem groups and aliases for downstream formal developments.
 
+## Start here
+
+- [Quick Start](docs/QUICKSTART.md) for installing the AFP entry and building a client
+- [Theorem Index](docs/THEOREM_INDEX.md) · [Machine-readable Theorem Index](docs/theorem-index.json) · [Theory Map](docs/THEORY_MAP.md)
+- [Independent Downstream Example](examples/downstream-client/README.md) for a constrained quadratic with an active boundary
+- [Official AFP entry](https://isa-afp.org/entries/Projected_Gradient_Descent.html) · [Citation information](#citation)
+
 ## Overview
 
 The entry formalizes a reusable fragment of smooth convex optimization theory.
